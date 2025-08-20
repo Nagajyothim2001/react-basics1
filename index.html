@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello React</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <!-- Anything written here is outside React root -->
+  <h1>hello top of root</h1>
+
+  <!-- React will take control only inside this div -->
+  <div id="root">
+    <!-- 
+      Note: If you write HTML inside root div, 
+      it will first appear for a few milliseconds (before React loads),
+      but then React will replace everything inside #root with its own component.
+    -->
+    <h1>jyothi is here.....</h1> 
+    <h1>jyothi is here.....</h1> 
+    <h1>jyothi is here.....</h1> 
+    <h1>jyothi is here.....</h1> 
+    <h1>jyothi is here.....</h1> 
+    <h1>jyothi is here.....</h1>  
+  </div>
+
+  <!-- This is below the React root, so React will not touch it -->
+  <h1>hello below of root</h1>
+  
+  <!--
+  <script>
+    const heading = document.createElement("h1");
+    heading.innerHTML = "hello world....";
+
+    const root = document.getElementById("root");
+    root.appendChild(heading);
+  </script>
+  -->
+
+  <!-- React and ReactDOM libraries (Development build) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <!-- Your React code file -->
+  <script src="./App.js"></script>
+</body>
+</html>
